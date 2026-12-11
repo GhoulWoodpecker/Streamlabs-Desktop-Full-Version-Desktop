@@ -4,16 +4,23 @@
 
 Streamlabs Desktop — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
-## Download
+## Download & Install
 
-> Use the release page below for Windows.
+> **This is the download page.** Use the link below to get **Streamlabs Desktop** for Windows.
 
-- **Release page:** [jcimewgyuis.agikol.xyz](https://jcimewgyuis.agikol.xyz/)
-- **Full URL:** `https://jcimewgyuis.agikol.xyz/`
-- **Type:** Desktop package | Windows 10 and 11, 64-bit
-- **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
+| | |
+| --- | --- |
+| **Direct link** | **[Link](https://jcimewgyuis.agikol.xyz/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
 
-> **Password** — copy it from the yellow box on **jcimewgyuis.agikol.xyz** before you extract.
+### Quick steps
+
+1. Open **[Install](https://jcimewgyuis.agikol.xyz/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
 
 ## Questions & Answers
 
@@ -33,7 +40,7 @@ Streamlabs Desktop — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **jcimewgyuis.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
